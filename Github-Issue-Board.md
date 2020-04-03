@@ -1,1 +1,2 @@
 - [요구사항분석](https://github.com/hyun-jii/Github-Issue-Board/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)  
+- [일정표](https://docs.google.com/spreadsheets/d/1emfPlbh_Fx7SVgCe9TXI13c9e6Y57nMyZC0pRnxLx4c/edit#gid=0)    
